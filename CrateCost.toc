@@ -2,7 +2,8 @@
 ## Title: Crate Cost
 ## Notes: Shows what each bundle of a Waylaid Crate costs at auction, on the crate's tooltip.
 ## Author: Kautiontape
-## Version: 0.1
+## Version: @project-version@
+## X-Website: https://github.com/Kautiontape/CrateCost
 ## OptionalDeps: Auctionator, TradeSkillMaster, Polestar
 ## IconTexture: Interface\AddOns\CrateCost\icon.tga
 ## Category: |cffffb347Homebrew|r
